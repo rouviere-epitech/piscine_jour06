@@ -16,14 +16,3 @@ char *my_strncpy(char *dest, char const *src, int n)
         dest[i] = '\0';
     return dest;
 }
-/*
-int main(void)
-{
-    char dest[5];
-    char *src = "iefzezc";
-
-    my_strncpy(dest, src, 3);
-    printf("%s", dest);
-    return 0;
-}
-*/
