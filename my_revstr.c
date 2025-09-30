@@ -28,7 +28,7 @@ char *my_revstr(char *str)
 {
     int len = my_strlen(str);
 
-    for (int i = 0; i < len/2; i++)
-        my_swap(&str[i], &str[len-i-1]);
+    for (int i = 0; i < len / 2; i++)
+        my_swap(&str[i], &str[len - i - 1]);
     return str;
 }
