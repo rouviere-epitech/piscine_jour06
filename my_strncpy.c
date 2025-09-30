@@ -5,6 +5,7 @@
 ** Displays either N if the integer passed as parameter is negative or P,
 ** if positive or null.
 */
+#include <stdio.h>
 char *my_strncpy(char *dest, char const *src, int n)
 {
     int i = 0;
@@ -15,3 +16,14 @@ char *my_strncpy(char *dest, char const *src, int n)
         dest[i] = '\0';
     return dest;
 }
+/*
+int main(void)
+{
+    char dest[5];
+    char *src = "iefzezc";
+
+    my_strncpy(dest, src, 3);
+    printf("%s", dest);
+    return 0;
+}
+*/
