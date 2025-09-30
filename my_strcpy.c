@@ -16,3 +16,12 @@ char *my_strcpy(char *dest, char const *src)
     return dest;
 }
 
+int main(void)
+{
+    char dest[5];
+    char *src = "ic";
+
+    my_strcpy(dest, src);
+    printf("%s", dest);
+    return 0;
+}
