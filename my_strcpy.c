@@ -15,7 +15,7 @@ char *my_strcpy(char *dest, char const *src)
     dest[i] = '\0';
     return dest;
 }
-
+/*
 int main(void)
 {
     char dest[5];
@@ -25,3 +25,4 @@ int main(void)
     printf("%s", dest);
     return 0;
 }
+*/
